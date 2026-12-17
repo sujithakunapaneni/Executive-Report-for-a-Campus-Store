@@ -1,0 +1,11 @@
+PASS: 42 unique orders across 14 dates
+PASS: 3 categories and 2 regions
+PASS: revenue equals quantity multiplied by unit price for every order
+PASS: all four chart files generated
+TOTAL REVENUE: 7176.00
+AVERAGE ORDER VALUE: 170.86
+CHART FILES:
+- category_revenue.png
+- daily_revenue.png
+- order_revenue_distribution.png
+- regional_order_values.png
